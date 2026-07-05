@@ -1,2 +1,2 @@
-# 2026kywa
-a web for exchaning project
+# 2026 KYWA by B
+
